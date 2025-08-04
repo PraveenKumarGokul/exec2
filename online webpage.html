@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Online Shop</title>
+</head>
+<body>
+    <h1>Welcome to Our Online Shop</h1>
+
+    <a href="#phone">Smart phone</a>
+    
+    <h2>Electronics</h2>
+    
+    <section id="phone">
+        <img src="iphone.jpg" alt="Smartphone" width="200" height="200" usemap="#iphoneMap" style="object-fit: cover;">
+        <map name="iphoneMap">
+            <area shape="rect" coords="0,0,200,100" href="second.html" alt="Buy iPhone Case">
+            <area shape="circle" coords="100,150,30" href="Z:\html\second.html" alt="Add to Cart">
+        </map>
+        <h3><a href="second.html">Smartphone X</a></h3>
+        <p>The iPhone is a line of smartphones developed and marketed by Apple Inc...</p>
+        <video autoplay muted loop playsinline width="320" height="240" controls>
+            <source src="phone.mp3.mp4" type="video/mp4">
+        </video>
+        <p><b>120000</b></p>
+        <a href="Z:\html\second.html">
+            <input type="button" value="cart">
+        </a>
+    </section>
+    
+    <a href="#tws">noise free</a>
+    <section id="tws">
+        <img src="noise.jpg" alt="Headphones" width="200" height="200" usemap="#twsMap" style="object-fit: cover;">
+        <map name="twsMap">
+            <area shape="rect" coords="0,0,200,100" href="second.html" alt="Buy Earbuds">
+            <area shape="circle" coords="100,150,30" href="Z:\html\second.html" alt="Add to Cart">
+        </map>
+        <h3><a href="second.html">Wireless Headphones</a></h3>
+        <p>Noise cancelling headphones with 30-hour battery.</p>
+        <video autoplay muted loop playsinline width="320" height="240" controls>
+            <source src="head.mp4" type="video/mp4">
+        </video>
+        <p><b>3500</b></p>
+    </section>
+    
+    <h2>Clothing</h2>
+    <a href="#tshirt">black tshirt</a>
+    <section id="tshirt">
+        <img src="tshirt.jpg" alt="T-Shirt" width="200" height="200" usemap="#tshirtMap" style="object-fit: cover;">
+        <map name="tshirtMap">
+            <area shape="rect" coords="0,0,200,100" href="second.html" alt="Buy T-Shirt">
+            <area shape="circle" coords="100,150,30" href="Z:\html\second.html" alt="Add to Cart">
+        </map>
+        <h3><a href="second.html">Cotton T-Shirt</a></h3>
+        <p>Comfortable 100% cotton t-shirt in various colors.</p>
+        <p><b>1200</b></p>
+    </section>
+
+    <a href="#jean">black jean</a>
+    <section id="jean">
+        <img src="jean.jpg" alt="Jeans" width="200" height="200" usemap="#jeanMap" style="object-fit: cover;">
+        <map name="jeanMap">
+            <area shape="rect" coords="0,0,200,100" href="second.html" alt="Buy Jeans">
+            <area shape="circle" coords="100,150,30" href="Z:\html\second.html" alt="Add to Cart">
+        </map>
+        <h3><a href="second.html">Slim Fit Jeans</a></h3>
+        <p>Stylish jeans with stretch fabric for comfort.</p>
+        <p><b>500</b></p>
+    </section>
+    
+    <h2>Check out our new product!</h2>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mp3">
+    </audio>
+    <br><br>
+    <video autoplay muted loop playsinline width="320" height="240" controls>
+        <source src="itachi.mp4" type="video/mp4">
+    </video>
+    <div id="cart-items">
+        <h2>Items in your cart:</h2>
+        <p><strong>iPhone 15 Pro Max</strong> - ₹120000</p>
+    </div>
+
+    <div id="total">
+        <h3>Total: ₹<span id="total-amount">120000</span></h3>
+        <img src="iphone.jpg" alt="Smartphone" width="200" height="200">
+    </div>
+
+    <p>
+        <a href="index.html"><button>Continue Shopping</button></a>
+        <button>Checkout</button>
+    </p>
+</body>
+</html>
